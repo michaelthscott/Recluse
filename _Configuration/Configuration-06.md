@@ -1,5 +1,8 @@
-# CASIO fx-7200G
-
+---
+layout: page
+title: CASIO fx-7200G
+series: Configuration
+---
 Prog 0\
 Fix 0\
 Mcl\
