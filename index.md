@@ -1,10 +1,10 @@
 ---
 layout: home
 ---
-#Texts
+# Texts
 
-#Paintings
+# Paintings
 
-#Configuration
+# Configuration
 
 
