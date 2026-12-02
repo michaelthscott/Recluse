@@ -10,3 +10,5 @@ collections:
     output: true
   Configuration:
     output: true
+  CASIO-fx-7200G:
+    output: true
