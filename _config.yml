@@ -6,7 +6,7 @@ url: "https://recluse.michaelthscott.org"
 collections:
   Paintings:
     output: true
-  Texts:
+  Text:
     output: true
   Configuration:
     output: true
