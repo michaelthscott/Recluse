@@ -1,18 +1,10 @@
 ---
 layout: default
 ---
-<article class="study">
-  <header class="post-header">
-    <h1 class="study-title">{{ page.title | escape }}</h1>
-  </header>
-
-  {% if page.image %}
-    <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="study-image">
-  {% endif %}
-
-  <div class="study-content">
+<article class="text">
+  {% include prev-next.html collection=page.collection %}
+  
+  <div class="text-content">
     {{ content }}
   </div>
-
-  {% include prev-next.html collection=page.collection %}
 </article>
