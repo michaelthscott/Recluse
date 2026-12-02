@@ -2,7 +2,7 @@ title: Recluse
 description: Exhibition at Galeria Nasoni in Porto, Portugal in 1991.
 author: Michael T. H. Scott
 theme: minima
-url: ""
+url: "https://michaelthscott.github.io/Recluse/"
 collections:
   Paintings:
     output: true
