@@ -1,6 +1,6 @@
 ---
 layout: configuration
-title: CASIO fx-7200G
+title: CASIO fx-7200G - Page 1 
 series: Configuration
 ---
 Prog 0\
