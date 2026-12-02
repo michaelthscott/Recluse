@@ -1,6 +1,6 @@
 ---
 layout: text
-title: Recluse
+title: English
 series: Texts
 ---
 # RECLUSE

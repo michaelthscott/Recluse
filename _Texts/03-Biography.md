@@ -1,6 +1,6 @@
 ---
 layout: text
-title: Recluse
+title: Biography
 series: Texts
 ---
 # MICHAEL SCOTT
@@ -11,6 +11,7 @@ Estudou na Chelsea School of Art, Londres.\
 BA e MA Fine Art Degrees, 1977-1981.
 
 ## EXPOSIÇÕES INDIVIDUAIS
+
 | 1991 | Galeria Atlântica, Porto. |
 
 ## EXPOSIÇOES COLECTIVAS

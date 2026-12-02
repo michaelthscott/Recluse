@@ -1,6 +1,6 @@
 ---
 layout: text
-title: Recluse
+title: Portuguese
 series: Texts
 ---
 # RECLUSE
