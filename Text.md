@@ -1,4 +1,4 @@
 ---
 layout: page
 ---
-{% include series-list.html collection="Texts" %}
+{% include series-list.html collection="Text" %}
