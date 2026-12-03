@@ -1,8 +1,16 @@
 ---
 layout: configuration
-title: CASIO fx-7200G - Page 1 
+title: Define shape 
 series: Configuration
 ---
+The following program defines a rectangle with a fixed area of 749,685.32 mm². 
+
+It picks portrait or landscape at random and a proportion somewhere between nearly square and 1:3. 
+
+It displays the height, width and half-dimensions. 
+
+It then picks a random corner, followed by four offsets from the centre lines, each labelled L or R. The offsets come in four sizes, set by sin T, of about 12%, 24%, 34% or 42% of the side. It also displays one-twelfth of the height and finally a random side (T, L, R or B).
+
 Prog 0\
 Fix 0\
 Mcl\

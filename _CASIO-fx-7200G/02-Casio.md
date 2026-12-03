@@ -1,8 +1,14 @@
 ---
 layout: configuration
-title: CASIO fx-7200G - Page 2
+title: Define embelishments
 series: Configuration
 ---
+The following program takes a height and width as input and defines a central zone inside them. The zone has side margins of H/12 and runs vertically from 0.3H on one side of centre to 0.2H on the other.
+
+It places one to three copies of the rectangle, scaled down to between 1/12 and 1/24. Each goes in the strip above the central zone (60% chance) or the strip below it (40%).
+
+It scatters 36 to 144 points over the whole area, each with a value of 0, 0.5 or 1. Every other point that falls in the central zone is discarded, so the zone ends up with about half the density of the rest.
+
 Prog 0\
 Fix 0\
 ?→H\
