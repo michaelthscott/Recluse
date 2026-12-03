@@ -2,8 +2,6 @@
 layout: page
 ---
 <article class="painting">
-    {% include prev-next.html collection=page.collection %}
-
   {% if page.image %}
     <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="painting-image">
   {% endif %}
@@ -11,4 +9,7 @@ layout: page
   <div class="painting-content">
     {{ content }}
   </div>
+  
+  {% include prev-next.html collection=page.collection %}
+
 </article>
