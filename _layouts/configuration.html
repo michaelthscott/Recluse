@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="configuration">
+    
+  {% include prev-next.html collection=page.collection %}
+    
+  {% if page.image %}
+    <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="study-image">
+  {% endif %}
+
+  <div class="study-content">
+    {{ content }}
+  </div>
+
+</article>

@@ -1,0 +1,14 @@
+title: ""
+description: Exhibition at Galeria Atlântica in Porto, Portugal in 1991.
+author: Michael T. H. Scott
+theme: minima
+url: "https://recluse.michaelthscott.org"
+collections:
+  Paintings:
+    output: true
+  Text:
+    output: true
+  Configuration:
+    output: true
+  CASIO-fx-7200G:
+    output: true
